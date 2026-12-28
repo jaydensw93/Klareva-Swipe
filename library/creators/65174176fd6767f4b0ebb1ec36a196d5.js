@@ -1,2 +1,2 @@
-window.CREATOR_META={"iters": 150000, "generated_at": "2026-12-27 13:16 UTC", "name": "Maggi"};
-window.CREATOR_ENC="x3edxI3GQATvO7Mhw4sUY2JdOeCPYM4j1u0EuowVbNd7tGkWI+kwAS38ukruvUfWqNPLFIjHHeAbIfvlh5TCIOyG7x7rM2FF9fBVKzVTjN9ih91+ZB3teSGGRzBaKuvlshUXAXnv6p51VUGBywQ1jv/SeW7mYG/6qoW6eKnX+tAyPMMWsALYQU5HAm/wNnAXnAVZaol+rYNE4WhH8kLhxHDW4ituwyaNQ1hts0LuMTLUtqw=";
+window.CREATOR_META={"iters": 150000, "generated_at": "2026-12-28 01:16 UTC", "name": "Maggi"};
+window.CREATOR_ENC="hOlcdvkAAsiK8zqvtiHzJqQfA3BxC45NRIgxKo7w+UMQmALOgX15z0PLkL9q2ZcJ8tFuSBJMM4/N8nQVl36KBMhb0JL5DCTkcGGfCVP3BM/CBbKTb6kmUp9tOzaYseWN+c/lE8QTvQ8D5mn32rHayNL3up57sZjEQFBS7IxpjEyESfIkvGdzGIffuiKvdouzqbhBXdYYD3QldUZzTPcjR7Feo9KKGAeHroK+o8JKHk7kiAc=";
